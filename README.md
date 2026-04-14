@@ -1,73 +1,83 @@
 # Lightweight Deepfake Detection Under Cross-Dataset Distribution Shift
 
-This project presents an independent research study on **lightweight deepfake detection** using **MobileNetV3-Small**, with a strong focus on **cross-dataset generalization under domain shift**.
+This repository presents an independent research study on **lightweight deepfake detection** using **MobileNetV3-Small**, with a strong focus on **cross-dataset robustness and real-world generalization under domain shift**.
 
-The work investigates how a compact vision model performs when trained on **FaceForensics++ (FF++)** and evaluated on **Celeb-DF v2**, highlighting the challenge of **real-world robustness** beyond in-distribution validation.
+The project investigates how a compact vision model behaves when trained on **FaceForensics++ (FF++)** and evaluated on **Celeb-DF v2**, highlighting the challenge of **distribution shift in practical deployment scenarios**.
 
-The project includes:
+This work includes:
 
-- full data preprocessing pipeline
-- baseline model training
-- stronger augmentation-based training
+- full preprocessing pipeline
+- baseline and augmented training
 - temporal modeling experiments
 - cross-dataset evaluation
 - inference benchmarking
-- live demo / saved video inference
-- manuscript, plots, metrics, and checkpoints
+- live / saved video demo
+- complete conference-style manuscript
+- plots, metrics, and trained checkpoints
 
-This repository is intended as a **research portfolio project** demonstrating independent experimental design, implementation, and analysis.
+This repository is designed as a **research portfolio project** demonstrating independent experimental design, implementation, evaluation, and scientific reporting.
 
 ---
 
 ## Research Objective
 
-The main objective of this work is to investigate:
+The primary objective of this work is to answer:
 
-> **How well does a lightweight deepfake detector generalize across datasets?**
+> **How well can a lightweight deepfake detector generalize across datasets?**
 
-While many models report strong validation performance within the same dataset, real-world deployment often involves **distribution shift**.
+Many deepfake detection models achieve high validation performance within the same dataset but fail under real-world distribution shift.
 
-This study specifically evaluates:
+This study focuses on:
 
-- **in-distribution performance**
-- **cross-dataset failure**
+- **in-distribution validation**
+- **cross-dataset failure analysis**
 - **robustness improvement through augmentation**
-- **temporal modeling effectiveness**
+- **temporal modeling comparison**
+- **deployment feasibility**
 
 ---
 
 ## Dataset
 
 ### Training Dataset
-- **FaceForensics++ (FF++)**
+**FaceForensics++ (FF++)**
 - 50 real videos
 - 150 fake videos
-- extracted frames:
-  - 1499 real
-  - 4496 fake
+
+Extracted frames:
+- 1499 real
+- 4496 fake
+
+---
 
 ### Cross-Dataset Evaluation
-- **Celeb-DF v2**
+**Celeb-DF v2**
 - total frames: **15225**
-  - 5262 real
-  - 9963 fake
+- real: **5262**
+- fake: **9963**
 
 ---
 
 ## Models Evaluated
 
-### 1) MobileNetV3-Small Baseline
+### 1. MobileNetV3-Small Baseline
 Lightweight CNN baseline trained on FF++.
 
-### 2) Augmented Baseline
-Stronger robustness-oriented augmentation pipeline including:
+---
+
+### 2. Augmented Baseline
+Robustness-oriented augmentation pipeline including:
+
 - horizontal flip
 - color jitter
 - blur
-- brightness and contrast perturbation
+- brightness / contrast perturbation
 
-### 3) Temporal Models
+---
+
+### 3. Temporal Models
 Two temporal experiments were conducted:
+
 - MobileNetV3 + LSTM
 - temporal average feature model
 
@@ -102,12 +112,12 @@ When evaluated on Celeb-DF v2:
 - accuracy dropped to **37.12%**
 - F1 dropped to **0.2511**
 
-This demonstrates the challenge of **dataset-specific overfitting**.
+This demonstrates strong dataset-specific overfitting.
 
 ---
 
 ### Augmentation significantly improved robustness
-The stronger augmentation pipeline improved cross-dataset results to:
+The stronger augmentation pipeline improved cross-dataset performance to:
 
 - **47.62% accuracy**
 - **0.5080 F1**
@@ -117,7 +127,7 @@ This is the strongest result of the study.
 ---
 
 ### Temporal models did not outperform augmentation
-Under the current experimental setup, temporal methods did not improve performance over the stronger augmented baseline.
+Under the current setup, temporal models did not outperform the augmented spatial baseline.
 
 This highlights the importance of robust spatial generalization.
 
@@ -137,10 +147,31 @@ This demonstrates practical feasibility for **real-time lightweight deployment**
 
 ---
 
+## Conference Paper
+
+The complete conference-style manuscript is included in the `paper/` folder.
+
+**Paper Title:**  
+*Lightweight Deepfake Detection under Cross-Dataset Distribution Shift: An Empirical Study of Robustness, Generalization, and Edge Deployment*
+
+**Location:**  
+`paper/deepfake_detection_research_paper.pdf`
+
+The paper includes:
+
+- methodology
+- experiments
+- cross-dataset robustness analysis
+- augmentation study
+- temporal comparison
+- deployment benchmarking
+
+---
+
 ## Project Structure
 
 ```text
-DeepFake Project/
+lightweight-deepfake-detection-generalization/
 │
 ├── scripts/
 ├── models/
@@ -150,6 +181,8 @@ DeepFake Project/
 ├── notes/
 ├── demo/
 ├── sample_data/
-├── paper.pdf
+├── paper/
+│   └── deepfake_detection_research_paper.pdf
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── .gitignore
