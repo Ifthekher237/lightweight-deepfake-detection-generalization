@@ -1,0 +1,37 @@
+Augmented Baseline: MobileNetV3-Small
+============================================================
+
+Training set class distribution:
+  fake: 3597
+  real: 1199
+  Total: 4796
+
+Augmentation applied (train only):
+  - RandomHorizontalFlip (p=0.5)
+  - ColorJitter (brightness=0.3, contrast=0.3, saturation=0.2, hue=0.05)
+  - RandomGaussianBlur (p=0.2, radius 0.1-1.5)
+  - RandomAffine (degrees=5, translate=(0.05, 0.05), scale=(0.95, 1.05))
+  - RandomGrayscale (p=0.05)
+
+Best epoch : 8
+Best val F1: 0.9639
+
+Epoch metrics:
+  Epoch 01: train_loss=0.3486, train_acc=0.5288, val_loss=0.3478, val_acc=0.5104, val_prec=0.7557, val_rec=0.5128, val_f1=0.6110
+  Epoch 02: train_loss=0.3352, train_acc=0.5565, val_loss=0.3119, val_acc=0.5847, val_prec=0.8639, val_rec=0.5295, val_f1=0.6566
+  Epoch 03: train_loss=0.2928, train_acc=0.6810, val_loss=0.2414, val_acc=0.7715, val_prec=0.8991, val_rec=0.7831, val_f1=0.8371
+  Epoch 04: train_loss=0.2333, train_acc=0.7404, val_loss=0.1892, val_acc=0.8190, val_prec=0.9241, val_rec=0.8265, val_f1=0.8726
+  Epoch 05: train_loss=0.1868, train_acc=0.8034, val_loss=0.1361, val_acc=0.8941, val_prec=0.9367, val_rec=0.9210, val_f1=0.9288
+  Epoch 06: train_loss=0.1525, train_acc=0.8528, val_loss=0.0962, val_acc=0.9324, val_prec=0.9524, val_rec=0.9577, val_f1=0.9551
+  Epoch 07: train_loss=0.1299, train_acc=0.8766, val_loss=0.0901, val_acc=0.9208, val_prec=0.9653, val_rec=0.9277, val_f1=0.9461
+  Epoch 08: train_loss=0.1143, train_acc=0.8864, val_loss=0.0878, val_acc=0.9458, val_prec=0.9613, val_rec=0.9666, val_f1=0.9639
+
+Best epoch classification report (validation):
+              precision    recall  f1-score   support
+
+        real       0.90      0.88      0.89       300
+        fake       0.96      0.97      0.96       899
+
+    accuracy                           0.95      1199
+   macro avg       0.93      0.92      0.93      1199
+weighted avg       0.95      0.95      0.95      1199

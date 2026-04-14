@@ -1,0 +1,34 @@
+Cross-Dataset Evaluation — Augmented Baseline
+Train : FaceForensics++ (augmented MobileNetV3-Small)
+Test  : Celeb-DF v2
+============================================================
+
+Test Set Class Distribution:
+  fake: 9963 frames
+  real: 5262 frames
+  Total: 15225 frames
+
+Evaluation Metrics:
+  Test Loss     : 1.4488
+  Test Accuracy : 0.4762
+  Precision     : 0.6591
+  Recall        : 0.4132
+  F1-Score      : 0.5080
+
+Confusion Matrix:
+  (Rows = True label, Cols = Predicted label)
+  Classes: [real=0, fake=1]
+
+  3133  2129
+  5846  4117
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        real       0.35      0.60      0.44      5262
+        fake       0.66      0.41      0.51      9963
+
+    accuracy                           0.48     15225
+   macro avg       0.50      0.50      0.47     15225
+weighted avg       0.55      0.48      0.48     15225
+

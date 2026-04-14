@@ -1,0 +1,7 @@
+data/
+external/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.tmp
+*.log

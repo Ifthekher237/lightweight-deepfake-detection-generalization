@@ -1,0 +1,27 @@
+Temporal MobileNetV3-Small + LSTM Training
+============================================================
+
+Best epoch: 1
+Best validation F1: 0.4969
+
+Epoch-wise metrics:
+Epoch 1: train_loss=0.6957, train_acc=0.5063, val_loss=0.7058, val_acc=0.3305, val_precision=0.5683, val_recall=0.4413, val_f1=0.4969
+Epoch 2: train_loss=0.6883, train_acc=0.5481, val_loss=0.7509, val_acc=0.1506, val_precision=0.3750, val_recall=0.2011, val_f1=0.2618
+Epoch 3: train_loss=0.6699, train_acc=0.5983, val_loss=0.9357, val_acc=0.1464, val_precision=0.3529, val_recall=0.1676, val_f1=0.2273
+Epoch 4: train_loss=0.6437, train_acc=0.6297, val_loss=1.1552, val_acc=0.1715, val_precision=0.4059, val_recall=0.2291, val_f1=0.2929
+Epoch 5: train_loss=0.6482, train_acc=0.6025, val_loss=1.0278, val_acc=0.2259, val_precision=0.4737, val_recall=0.3017, val_f1=0.3686
+Epoch 6: train_loss=0.6011, train_acc=0.6862, val_loss=1.3679, val_acc=0.1715, val_precision=0.4059, val_recall=0.2291, val_f1=0.2929
+Epoch 7: train_loss=0.5885, train_acc=0.6736, val_loss=1.3289, val_acc=0.2218, val_precision=0.4690, val_recall=0.2961, val_f1=0.3630
+Epoch 8: train_loss=0.5560, train_acc=0.6904, val_loss=1.5792, val_acc=0.1715, val_precision=0.4059, val_recall=0.2291, val_f1=0.2929
+Epoch 9: train_loss=0.5218, train_acc=0.7134, val_loss=1.8914, val_acc=0.2050, val_precision=0.4495, val_recall=0.2737, val_f1=0.3403
+Epoch 10: train_loss=0.4779, train_acc=0.7259, val_loss=1.8751, val_acc=0.2259, val_precision=0.4737, val_recall=0.3017, val_f1=0.3686
+
+Best model classification report (validation):
+              precision    recall  f1-score   support
+
+        real       0.00      0.00      0.00        60
+        fake       0.57      0.44      0.50       179
+
+    accuracy                           0.33       239
+   macro avg       0.28      0.22      0.25       239
+weighted avg       0.43      0.33      0.37       239

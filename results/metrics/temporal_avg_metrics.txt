@@ -1,0 +1,27 @@
+Temporal Average Feature Model Results
+============================================================
+
+Best epoch: 5
+Best validation F1: 0.4825
+
+Epoch-wise metrics:
+Epoch 1: train_loss=0.6920, train_acc=0.5397, val_loss=0.7079, val_acc=0.1464, val_precision=0.3239, val_recall=0.1285, val_f1=0.1840
+Epoch 2: train_loss=0.6882, train_acc=0.5607, val_loss=0.7302, val_acc=0.1590, val_precision=0.3382, val_recall=0.1285, val_f1=0.1862
+Epoch 3: train_loss=0.6872, train_acc=0.5460, val_loss=0.7270, val_acc=0.2762, val_precision=0.5238, val_recall=0.3687, val_f1=0.4328
+Epoch 4: train_loss=0.6844, train_acc=0.5460, val_loss=0.7486, val_acc=0.1757, val_precision=0.4100, val_recall=0.2291, val_f1=0.2939
+Epoch 5: train_loss=0.6787, train_acc=0.5732, val_loss=0.7446, val_acc=0.3180, val_precision=0.5588, val_recall=0.4246, val_f1=0.4825
+Epoch 6: train_loss=0.6753, train_acc=0.5753, val_loss=0.8420, val_acc=0.1506, val_precision=0.3333, val_recall=0.1341, val_f1=0.1912
+Epoch 7: train_loss=0.6679, train_acc=0.5795, val_loss=0.8390, val_acc=0.1715, val_precision=0.4059, val_recall=0.2291, val_f1=0.2929
+Epoch 8: train_loss=0.6659, train_acc=0.6276, val_loss=0.8851, val_acc=0.1674, val_precision=0.3913, val_recall=0.2011, val_f1=0.2657
+Epoch 9: train_loss=0.6523, train_acc=0.6192, val_loss=0.9485, val_acc=0.1799, val_precision=0.4045, val_recall=0.2011, val_f1=0.2687
+Epoch 10: train_loss=0.6492, train_acc=0.6172, val_loss=1.0196, val_acc=0.1548, val_precision=0.3506, val_recall=0.1508, val_f1=0.2109
+
+Best model classification report (validation):
+              precision    recall  f1-score   support
+
+        real       0.00      0.00      0.00        60
+        fake       0.56      0.42      0.48       179
+
+    accuracy                           0.32       239
+   macro avg       0.28      0.21      0.24       239
+weighted avg       0.42      0.32      0.36       239

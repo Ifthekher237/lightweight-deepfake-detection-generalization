@@ -1,0 +1,33 @@
+Inference Efficiency Benchmark
+Model: MobileNetV3-Small (Augmented Baseline)
+=======================================================
+
+Device Info:
+  Benchmark device  : CPU
+  PyTorch version   : 2.9.0+cpu
+
+Model Info:
+  Checkpoint        : models\mobilenetv3_baseline_augmented.pth
+  File size         : 5.92 MB
+  Total parameters  : 1,518,881
+  Trainable params  : 1,518,881
+  Input size        : 1 x 3 x 224 x 224
+  Batch size        : 1 (frame-by-frame)
+
+Benchmark Settings:
+  Total frames loaded  : 200
+  Warmup iterations    : 10
+  Benchmarked frames   : 190
+  Timing method        : time.perf_counter()
+  Gradient             : disabled (torch.no_grad)
+
+Benchmark Results:
+  Avg inference time   : 10.839 ms/frame
+  Std deviation        : 2.042 ms
+  Min inference time   : 8.798 ms
+  Max inference time   : 15.945 ms
+  Total inference time : 2.059 s
+  Frames per second    : 92.26 FPS
+
+Paper-Ready Summary:
+  MobileNetV3-Small achieved 10.8 ms/frame (92.3 FPS) on CPU with a model size of 5.9 MB and 1,518,881 trainable parameters.

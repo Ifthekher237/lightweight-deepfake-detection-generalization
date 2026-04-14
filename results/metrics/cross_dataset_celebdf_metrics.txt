@@ -1,0 +1,34 @@
+Cross-Dataset Evaluation Results
+Train set : FaceForensics++ (frame-level baseline)
+Test set  : Celeb-DF v2
+============================================================
+
+Test Set Class Distribution:
+  fake: 9963 frames
+  real: 5262 frames
+  Total: 15225 frames
+
+Evaluation Metrics:
+  Test Loss     : 1.9994
+  Test Accuracy : 0.3712
+  Precision     : 0.5691
+  Recall        : 0.1611
+  F1-Score      : 0.2511
+
+Confusion Matrix:
+  (Rows = True label, Cols = Predicted label)
+  Classes: [real=0, fake=1]
+
+  4047  1215
+  8358  1605
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        real       0.33      0.77      0.46      5262
+        fake       0.57      0.16      0.25      9963
+
+    accuracy                           0.37     15225
+   macro avg       0.45      0.47      0.35     15225
+weighted avg       0.49      0.37      0.32     15225
+
